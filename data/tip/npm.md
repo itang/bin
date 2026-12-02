@@ -28,6 +28,9 @@
     $ npm config set registry https://registry.npmjs.org
 
 
+    # create vite project
+    npm create vite@latest
+
     npm login --registry=https://registry.npmjs.org           
     
     npm config set @haishan-dev:registry https://registry.npmjs.org
